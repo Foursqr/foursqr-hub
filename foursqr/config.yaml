@@ -1,7 +1,7 @@
 name: foursqr
-version: "0.39.0"
+version: "0.40.0"
 slug: foursqr
-description: Je hele woning in één overzicht. KNX herkennen, begrijpen en bedienen.
+description: Your whole home in one view. Recognise, understand and control KNX.
 url: https://knx.foursqr.ai
 arch:
   - aarch64
